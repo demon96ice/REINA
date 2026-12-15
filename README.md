@@ -7,6 +7,6 @@ Minecraft Java Edition 26.3, Java 25, Fabric Loader 0.20.1 или новее. П
 
 Для пересборки из распакованного архива нужны Python 3, JDK 25 и интернет. Запустите python build.py в папке исходников. Исходный рисунок находится в logo.svg, игра читает res/assets/reina/textures/logo.png.
 
-[Скачать мод для Minecraft 26.3](https://github.com/demon96ice/REINA/releases/download/v0.1.0/REINA-26.3.jar)
+[Скачать мод для Minecraft 26.3](https://raw.githubusercontent.com/demon96ice/REINA/v0.1.0/downloads/REINA-26.3.jar)
 
 Предварительная сборка. Запуск в игре пока не проверен.
