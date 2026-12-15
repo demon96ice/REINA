@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"reina","name":"R.E.I.N.A.","version":"0.1.0","description":"Resonant Entity for Integrated Neural Awareness","environment":"client","icon":"assets/reina/textures/logo.png","mixins":["reina.mixins.json"],"depends":{"fabricloader":">=0.20.1","minecraft":"26.3","java":">=25"}}
